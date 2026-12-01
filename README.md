@@ -51,7 +51,6 @@
 
 - [lakehouse_data_platform](https://github.com/AbdelqaderMuhammad/lakehouse_data_platform) — end-to-end lakehouse data platform
 - [elt-gcp-infra](https://github.com/AbdelqaderMuhammad/elt-gcp-infra) — Terraform infrastructure for an ELT stack on GCP
-- [analytics_with_dbt](https://github.com/AbdelqaderMuhammad/analytics_with_dbt) — analytics engineering with dbt
 - [weather-data-pipeline-project](https://github.com/AbdelqaderMuhammad/weather-data-pipeline-project) — batch pipeline ingesting weather API data
 
 <h3 align="left">Connect with me:</h3>
