@@ -4,10 +4,11 @@
 <img src="https://komarev.com/ghpvc/?username=AbdelqaderMuhammad&label=Profile%20views&color=0e75b6&style=flat" alt="AbdelqaderMuhammad" />
 </p>
 
-- 💻 Senior Data Engineer with 7 years in software and data engineering, focused on enterprise data platforms
-- 🏗️ Leading the migration of a legacy SQL Server warehouse to a **cloud-native lakehouse on GCP, Apache Iceberg and Snowflake**
-- 🔄 Building metadata-driven ingestion with **dlt and Airbyte**, **dbt** dimensional models and **Dagster** orchestration
-- 🧩 Focused on data quality, observability and maintainable pipelines
+- 💻 Data Engineer building reliable, scalable data platforms
+- 🏗️ Designing modern cloud data warehouse and lakehouse architectures
+- 🔄 Building batch ELT pipelines with incremental, idempotent loads and schema evolution
+- 🧩 Data modeling with dimensional models, SCDs and the medallion architecture
+- ⚙️ Focused on orchestration, data quality and observability
 - 🌍 Based in Riyadh, Saudi Arabia
 - 📫 Reach me at **[abdelqadermuh@gmail.com](mailto:abdelqadermuh@gmail.com)**
 
@@ -16,7 +17,6 @@
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 **Warehouses, Lakehouse & Databases**<br>
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
@@ -42,8 +42,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-**Compute & Serving**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+**Processing & BI**<br>
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat&logo=polars&logoColor=white)
 ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat&logo=metabase&logoColor=white)
